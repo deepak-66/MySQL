@@ -113,7 +113,7 @@ This section contains database fundamentals, SQL commands, database design, quer
 
 ## Projects
 
-### Sports Hub Management System
+### Quick Blood-->
 
 **Technology Used:** MySQL
 
@@ -138,8 +138,7 @@ MySQL
     ├── Joins/
     ├── Subqueries/
     ├── Normalization/
-    ├── Advanced_MySQL/
-    └── Sports_Hub_Management_System/
+    |── Advanced_MySQL/
 ```
 
 *Note: The structure above is a suggested organization. Actual folders may vary based on repository contents.*
